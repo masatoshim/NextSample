@@ -6,6 +6,7 @@ export const dynamic = 'force-dynamic';
 export default async function Home() {
   // すべてのレビュー情報を取得
   const reviews = await getAllReviews();
+  console.log(reviews);
   return (
     <>
       {/** 取得したラビュー情報をもとにリストを生成 */}
